@@ -1,0 +1,18 @@
+[
+  {
+    "id_akun": "AKN-001",
+    "username": "admin",
+    "salt": "ce4393dd77ad8e23a86512cf329d93cf",
+    "hash_password": "d59c0968f892bc6d9031a6c390c76cb3e5927e4beb12f4f0d4aab49aa0109176",
+    "peran": "admin",
+    "id_pelanggan": null
+  },
+  {
+    "id_akun": "AKN-002",
+    "username": "raihan",
+    "salt": "b944da4b2bd0cf5c58a3327374a3ad2e",
+    "hash_password": "1dccb68045c2caef1c530a5ce187a0e5c646e3722e8bebb67673132dc0ac3945",
+    "peran": "customer",
+    "id_pelanggan": "PLG-001"
+  }
+]
